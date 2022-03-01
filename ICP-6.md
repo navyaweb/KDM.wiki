@@ -4,7 +4,7 @@ Navya Yarlagadda(16315605)
 
 Yogi Siva Geethika Chekuri(16319991)
 
-# You tube link: 
+# You tube link: https://youtu.be/cuEwwOF6F7A
 
 # KDM In class programming(ICP)-6
 
@@ -231,6 +231,10 @@ Run : Run 10
 We get the best value from the number of passes as : 25
 with alpha value : Auto
 and with number of topics as : 5
+
+![](https://github.com/navyaweb/KDM/blob/main/table.png)
+
+
 
 
 
