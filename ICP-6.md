@@ -183,7 +183,7 @@ A higher alpha value will give a higher coherence score
 
 Coherence score increases with increase in number of topics
 
-The range we used is
+The range we used is 1 to 10
 
 ## Alpha value : symmetric, Auto
 
