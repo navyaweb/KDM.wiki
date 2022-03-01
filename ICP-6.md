@@ -14,10 +14,19 @@ Finding the difference between the coherence values after performing multiple ru
 
 Installing pyLDAvis
 
+![](https://github.com/navyaweb/KDM/blob/main/ICP%206.ipynb%20-%20Colaboratory%20-%20Google%20Chrome%202_28_2022%2011_00_48%20AM.png)
+
+
 Importing all the libraries 
+
+![](https://github.com/navyaweb/KDM/blob/main/ICP%206.ipynb%20-%20Colaboratory%20-%20Google%20Chrome%202_28_2022%2011_01_09%20AM.png)
+
 
 
 Reading the data from the data set and perform tokenization
+
+![](https://github.com/navyaweb/KDM/blob/main/ICP%206.ipynb%20-%20Colaboratory%20-%20Google%20Chrome%202_28_2022%2011_06_13%20AM.png)
+
 
 # Run the source code multiple times to Picking the three hyper parameters, record the coherence code and perform the visulaization
 
@@ -25,147 +34,135 @@ Reading the data from the data set and perform tokenization
 
 Values changed are:
 
-Number of topics:
+Number of topics:7
 
-Alpha value:
+Alpha value: Auto
 
-Number of passes:
+Number of passes:15
 
-Coherence Score:
+![](https://github.com/navyaweb/KDM/blob/main/Screenshot%20(684).png)
+
+Coherence Score:0.4333
+
+![](https://github.com/navyaweb/KDM/blob/main/Screenshot%20(685).png)
+
+Comparing the similarity score:
+
+![](https://github.com/navyaweb/KDM/blob/main/Screenshot%20(686).png)
+
 
 Visualization:
+
+![](https://github.com/navyaweb/KDM/blob/main/Screenshot%20(687).png)
 
 # Run 2:
 
 Values changed are:
 
-Number of topics:
+Number of topics:10
 
-Alpha value:
+Alpha value:0.01
 
-Number of passes:
+Number of passes:10
 
-Coherence Score:
-
-Visualization:
-
+Coherence Score:0.4332
 
 # Run 3:
 
 Values changed are:
 
-Number of topics:
+Number of topics:8
 
-Alpha value:
+Alpha value: Auto
 
-Number of passes:
+Number of passes:20
 
-
-Coherence Score:
-
-Visualization:
+Coherence Score:0.4289
 
 # Run 4:
 
 Values changed are:
 
-Number of topics:
+Number of topics:6
 
-Alpha value:
+Alpha value: Auto
 
-Number of passes:
+Number of passes:20
 
-Coherence Score:
-
-Visualization:
-
+Coherence Score:0.4276
 
 # Run 5:
 
 Values changed are:
 
-Number of topics:
+Number of topics:10
 
-Alpha value:
+Alpha value:Symmetric
 
-Number of passes:
+Number of passes:17
 
 
-Coherence Score:
-
-Visualization:
-
+Coherence Score:0.4343
 # Run 6:
 
 Values changed are:
 
-Number of topics:
+Number of topics:8
 
-Alpha value:
+Alpha value:0.01
 
-Number of passes:
+Number of passes:24
 
-Coherence Score:
-
-Visualization:
-
+Coherence Score:0.4230
 
 # Run 7:
 
 Values changed are:
 
-Number of topics:
+Number of topics:7
 
-Alpha value:
+Alpha value: Auto
+Number of passes:10
 
-Number of passes:
-
-Coherence Score:
-
-Visualization:
+Coherence Score:0.4343
 
 
 # Run 8:
 
 Values changed are:
 
-Number of topics:
+Number of topics:8
 
-Alpha value:
+Alpha value:0.01
 
-Number of passes:
+Number of passes:24
 
-Coherence Score:
 
-Visualization:
-
+Coherence Score:0.4230
 
 # Run 9:
 
 Values changed are:
 
-Number of topics:
+Number of topics:10
 
-Alpha value:
+Alpha value:0.01
 
-Number of passes:
+Number of passes:10
 
-Coherence Score:
-
-Visualization:
-
+Coherence Score:0.4332
 
 # Run 10:
 
 Values changed are:
 
-Number of topics:
+Number of topics:5
 
-Alpha value:
+Alpha value: Auto
 
-Number of passes:
+Number of passes:25
 
-Coherence Score:
+Coherence Score: 0.4836
 
 Visualization:
 
@@ -198,11 +195,11 @@ Auto is used to set the best values for the hyper parameters
 
 The best run we get from the all the values is
 
-Run :
+Run : Run 10
 
-We get the best value from the number of passes as 
-with alpha value 
-and with number of topics as :
+We get the best value from the number of passes as : 25
+with alpha value : Auto
+and with number of topics as : 5
 
 
 
