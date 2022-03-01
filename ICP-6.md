@@ -77,7 +77,17 @@ Alpha value: Auto
 
 Number of passes:20
 
+![](https://github.com/navyaweb/KDM/blob/main/ICP%206.ipynb%20-%20Colaboratory%20-%20Google%20Chrome%202_28_2022%2011_33_25%20AM.png)
+
+
 Coherence Score:0.4289
+
+![](https://github.com/navyaweb/KDM/blob/main/ICP%206.ipynb%20-%20Colaboratory%20-%20Google%20Chrome%202_28_2022%2011_33_36%20AM.png)
+
+![](https://github.com/navyaweb/KDM/blob/main/ICP%206.ipynb%20-%20Colaboratory%20-%20Google%20Chrome%202_28_2022%2011_33_44%20AM.png)
+
+![](https://github.com/navyaweb/KDM/blob/main/ICP%206.ipynb%20-%20Colaboratory%20-%20Google%20Chrome%202_28_2022%2011_33_54%20AM.png)
+
 
 # Run 4:
 
@@ -97,9 +107,15 @@ Values changed are:
 
 Number of topics:10
 
-Alpha value:Symmetric
+Alpha value: Symmetric
 
 Number of passes:17
+
+![](https://github.com/navyaweb/KDM/blob/main/ICP%206.ipynb%20-%20Colaboratory%20-%20Google%20Chrome%202_28_2022%209_42_48%20PM.png)
+
+![](https://github.com/navyaweb/KDM/blob/main/ICP%206.ipynb%20-%20Colaboratory%20-%20Google%20Chrome%202_28_2022%209_42_57%20PM.png)
+
+
 
 
 Coherence Score:0.4343
@@ -122,7 +138,14 @@ Values changed are:
 Number of topics:7
 
 Alpha value: Auto
+
 Number of passes:10
+
+![](https://github.com/navyaweb/KDM/blob/main/ICP%206.ipynb%20-%20Colaboratory%20-%20Google%20Chrome%202_28_2022%209_39_59%20PM.png)
+
+![](https://github.com/navyaweb/KDM/blob/main/ICP%206.ipynb%20-%20Colaboratory%20-%20Google%20Chrome%202_28_2022%209_40_07%20PM.png)
+
+
 
 Coherence Score:0.4343
 
@@ -137,6 +160,10 @@ Alpha value:0.01
 
 Number of passes:24
 
+![](https://github.com/navyaweb/KDM/blob/main/ICP%206.ipynb%20-%20Colaboratory%20-%20Google%20Chrome%202_28_2022%209_46_08%20PM.png)
+
+![](https://github.com/navyaweb/KDM/blob/main/ICP%206.ipynb%20-%20Colaboratory%20-%20Google%20Chrome%202_28_2022%209_53_03%20PM.png)
+
 
 Coherence Score:0.4230
 
@@ -149,6 +176,10 @@ Number of topics:10
 Alpha value:0.01
 
 Number of passes:10
+![](https://github.com/navyaweb/KDM/blob/main/ICP%206.ipynb%20-%20Colaboratory%20-%20Google%20Chrome%202_28_2022%209_52_39%20PM.png)
+
+![](https://github.com/navyaweb/KDM/blob/main/ICP%206.ipynb%20-%20Colaboratory%20-%20Google%20Chrome%202_28_2022%209_47_57%20PM.png)
+
 
 Coherence Score:0.4332
 
