@@ -141,3 +141,7 @@ There are 5 dense layers in the model and the dropout ratio is set to 0.6 the ba
 
 ![](https://github.com/navyaweb/KDM/blob/main/Screen%20shots/10.ipynb%20-%20Colaboratory%20-%20Google%20Chrome%204_18_2022%203_08_12%20PM.png)
 
+Report all the changes into a tabular form for easy comparison.
+
+![](https://github.com/navyaweb/KDM/blob/main/icp%20-%20Microsoft%20Word%20(Product%20Activation%20Failed)%204_18_2022%2010_54_56%20PM%20(2).png)
+
