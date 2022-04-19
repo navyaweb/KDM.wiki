@@ -4,7 +4,7 @@ Navya Yarlagadda(16315605)
 
 Yogi Siva Geethika Chekuri(16319991)
 
-# You tube link: 
+# You tube link:  https://youtu.be/OprAw59CbVg
 
 # KDM In class programming(ICP)-10
 
@@ -13,8 +13,8 @@ Yogi Siva Geethika Chekuri(16319991)
 Change the following hyper parameters in the source code and compare your results with the original model
 
 The packages required to perform the execution are imported including various libraries
-![](https://github.com/navyaweb/KDM/blob/main/Screen%20shots/KDM_ICP10.ipynb%20-%20Colaboratory%20-%20Google%20Chrome%204_18_2022%2012_34_04%20PM.png)
 
+![](https://github.com/navyaweb/KDM/blob/main/Screen%20shots/KDM_ICP10.ipynb%20-%20Colaboratory%20-%20Google%20Chrome%204_18_2022%2012_34_04%20PM.png)
 
 Download and read the dataset
 
@@ -28,8 +28,6 @@ Plot the rating visualization graph and polarity rating graph
 Processing the data and setting the sample size for Positive reviews
 
 ![](https://github.com/navyaweb/KDM/blob/main/Screen%20shots/KDM_ICP10.ipynb%20-%20Colaboratory%20-%20Google%20Chrome%204_18_2022%201_04_51%20PM.png)
-
-
 
 It will allow the sampling of same row more than once
 
@@ -61,6 +59,9 @@ change the train/test ratio and compare your findings with original train/test s
 
 Train - test Split ratio 60:40 (Training 60% and testing 40%)
 
+![](https://github.com/navyaweb/KDM/blob/main/KDM_ICP10.ipynb%20-%20Colaboratory%20-%20Google%20Chrome%204_18_2022%201_04_51%20PM.png)
+
+
 Train - test split ratio 80:20 (Training 80% and testing 20%)
 
 ![](https://github.com/navyaweb/KDM/blob/main/Screen%20shots/icp10.ipynb%20-%20Colaboratory%20-%20Google%20Chrome%204_18_2022%203_04_49%20PM.png)
@@ -72,12 +73,19 @@ Change the number of layers in model by adding a layer and dropping a layer (you
 
 There are 4 layers in the deep learning model and the dropout ratio is set to 0.5
 
+![](https://github.com/navyaweb/KDM/blob/main/icp10.ipynb%20-%20Colaboratory%20-%20Google%20Chrome%204_18_2022%202_34_27%20PM.png)
+
+
 There are 5 dense layers in the deep learning model and the dropout ratio is 0.4
+
 ![](https://github.com/navyaweb/KDM/blob/main/Screen%20shots/icp10.ipynb%20-%20Colaboratory%20-%20Google%20Chrome%204_18_2022%202_34_27%20PM.png)
 
 
 
 There are 5 dense layers in the model and the dropout ratio is set to 0.6
+
+![](https://github.com/navyaweb/KDM/blob/main/10.ipynb%20-%20Colaboratory%20-%20Google%20Chrome%204_18_2022%2010_36_44%20PM.png)
+
 
 Task c:
 
@@ -114,7 +122,6 @@ There are 4 layers in the model and dropout ratio is set to 0.5 and sample size 
 
 ![](https://github.com/navyaweb/KDM/blob/main/Screen%20shots/10.ipynb%20-%20Colaboratory%20-%20Google%20Chrome%204_18_2022%203_29_18%20PM.png)
 
-There are 5 dense layers in the model and the dropout ratio is set to 0.6 and sample size is 7000
 
 Task e:
 
@@ -125,6 +132,10 @@ There are 4 layers in the deep learning model with a batch size of 256
 
 
 There are 5 dense layers in the deep learning model and the batch size is 300
+
+![](https://github.com/navyaweb/KDM/blob/main/icp10.ipynb%20-%20Colaboratory%20-%20Google%20Chrome%204_18_2022%2010_38_10%20PM.png)
+
+
 
 There are 5 dense layers in the model and the dropout ratio is set to 0.6 the batch size is 128
 
